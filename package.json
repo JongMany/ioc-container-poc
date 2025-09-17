@@ -1,0 +1,12 @@
+{
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2",
+    "reflect-metadata": "^0.2.2"
+  },
+  "scripts": {
+    "test": "npx ts-node ./src/nano-di.tests.ts",
+    "test-v2": "npx ts-node ./src/nano-di.v2.tests.ts",
+    "test-advanced": "npx ts-node ./src/nano-di.extra.tests.ts"
+  }
+}
